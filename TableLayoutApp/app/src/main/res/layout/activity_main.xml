@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:stretchColumns="1"
+    android:padding="20dp">
+
+    <TableRow>
+
+        <TextView
+            android:text="Time:"
+            android:textSize="18sp"/>
+
+        <TextClock
+            android:format12Hour="hh:mm a"
+            android:textSize="18sp"/>
+
+    </TableRow>
+
+    <TableRow>
+
+        <TextView
+            android:text="First Name:"
+            android:textSize="18sp"/>
+
+        <EditText
+            android:hint="Enter First Name"
+            android:inputType="textPersonName"/>
+
+    </TableRow>
+
+    <TableRow>
+
+        <TextView
+            android:text="Last Name:"
+            android:textSize="18sp"/>
+
+        <EditText
+            android:hint="Enter Last Name"
+            android:inputType="textPersonName"/>
+
+    </TableRow>
+
+    <TableRow>
+
+        <TextView
+            android:text="Rating:"
+            android:textSize="18sp"/>
+
+        <RatingBar
+            android:numStars="5"
+            android:stepSize="1"/>
+
+    </TableRow>
+
+    <TableRow
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/submitBtn"
+            android:text="SUBMIT"/>
+
+    </TableRow>
+
+</TableLayout>
